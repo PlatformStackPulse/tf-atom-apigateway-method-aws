@@ -24,7 +24,7 @@ Terraform atom that defines an HTTP method (`aws_api_gateway_method`) on an exis
 
 ```hcl
 module "api_method" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-method-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-method-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
